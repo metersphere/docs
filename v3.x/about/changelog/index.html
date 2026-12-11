@@ -22,7 +22,7 @@
       
       
       <link rel="icon" href="../../img/facio.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -35,10 +35,10 @@
 <link href="../../css/f2c-header.css" rel="stylesheet" type="text/css">
 
 
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -3173,6 +3173,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#v3611-lts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.6.11-lts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3610-lts" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3443,6 +3454,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#v3611-lts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.6.11-lts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3610-lts" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3674,6 +3696,61 @@
 <div class="admonition ms-abstract">
 <p class="admonition-title">💥💥重要提醒💥💥</p>
 <p>MeterSphere V3 产品定位发生变化，不支持从 v1.x 和 v2.x 版本升级到 v3.0。</p>
+</div>
+<h2 id="v3611-lts">v3.6.11-lts<a class="headerlink" href="#v3611-lts" title="Permanent link">¶</a></h2>
+<hr>
+<p>2026年12月11日</p>
+<div class="admonition ms-abstract">
+<p class="admonition-title">💥💥重要提醒💥💥</p>
+<ul>
+<li>MeterSphere V3 产品定位发生变化，不支持从 v1.x 和 v2.x 版本升级到 v3.0。</li>
+<li>License 由 GPLv3 变更为 <a href="https://github.com/metersphere/metersphere/blob/v3.x/LICENSE">FIT2CLOUD Open Source License</a>。</li>
+</ul>
+</div>
+<div class="admonition ms-abstract">
+<p class="admonition-title">缺陷修复 <img alt="🌴" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f334.png" title=":palm_tree:"></p>
+<ul>
+<li>fix(接口测试)：修复接口场景中使用 Python 3 脚本修改环境参数失败的问题（#35716）。</li>
+<li>fix(测试计划)：修复测试计划详情按「缺陷数」筛选后，跨页全选并批量操作时报错的问题 (#35714)。</li>
+</ul>
+</div>
+<div class="admonition ms-abstract">
+<p class="admonition-title">漏洞修复 <img alt="🌟" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f31f.png" title=":star2:"></p>
+<ul>
+<li>修复接口签名校验失败后，请求仍可能通过身份验证的问题。</li>
+<li>修复登录信息加密所使用的默认密钥强度不足的问题。</li>
+<li>修复跨站请求伪造（CSRF）防护令牌使用固定加密参数、且重复使用固定初始化向量的问题，并将令牌绑定至登录会话。</li>
+<li>修复普通用户可越权修改系统访问地址、导致邀请链接指向错误地址的问题。</li>
+<li>修复项目管理员在管理成员时可能越权取得系统管理员权限的问题。</li>
+<li>修复组织管理员可越权授予系统级权限、进而可能导致远程代码执行的问题。</li>
+<li>修复部分项目操作缺少资源归属校验、可能导致跨项目越权的问题。</li>
+<li>修复用户可越权读取其他项目成员信息的问题。</li>
+<li>修复项目成员可越权读取、修改或删除其他项目自定义字段的问题。</li>
+<li>修复组织管理员可越权删除其他组织自定义字段的问题。</li>
+<li>修复用户可越权读取其他组织服务集成凭据的问题。</li>
+<li>修复组织管理员可越权删除其他组织服务集成配置的问题。</li>
+<li>修复项目成员可越权解除其他项目中用例与缺陷或需求的关联的问题。</li>
+<li>修复项目成员可越权永久删除其他项目缺陷的问题。</li>
+<li>修复项目成员可越权下载其他项目私有文件的问题。</li>
+<li>修复文件下载和预览功能因缺少访问校验、可能导致未登录用户读取服务端文件或获取存储资源信息的问题。</li>
+<li>修复资源池容量查询中的越权漏洞和服务端请求伪造（SSRF）漏洞，并增强集群令牌签名密钥强度。</li>
+<li>修复接口模拟服务在匹配部分请求时可能耗尽服务资源、导致服务不可用的问题。</li>
+<li>修复接口和场景报告的分享令牌未与对应报告绑定、可能导致跨项目查看报告的问题。</li>
+<li>修复接口文档和公共脚本访问时权限校验遗漏、可能使未授权用户读取项目信息的问题。</li>
+<li>修复接口文档分享中可能发生的存储型 SQL 注入漏洞。</li>
+<li>修复组合查询中可能发生的 SQL 注入漏洞。</li>
+<li>修复异步导出任务完成或取消后工作线程未释放的问题。</li>
+<li>修复使用本地存储时，未登录用户可能读取服务器本地文件的问题。</li>
+</ul>
+</div>
+<div class="admonition ms-abstract">
+<p class="admonition-title">依赖项升级 <img alt="🌻" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f33b.png" title=":sunflower:"></p>
+<ul>
+<li>升级接口测试使用的数据解析组件。</li>
+<li>升级 Spring Boot 版本及部分第三方依赖 JAR 包版本。</li>
+<li>升级前端国际化相关依赖组件。</li>
+<li>升级 Helm Chart 中相关基础镜像（#35712）。</li>
+</ul>
 </div>
 <h2 id="v3610-lts">v3.6.10-lts<a class="headerlink" href="#v3610-lts" title="Permanent link">¶</a></h2>
 <hr>
@@ -4321,11 +4398,11 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.top", "search.suggest", "search.highlight", "search.share", "header.autohide"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": {"provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.top", "search.suggest", "search.highlight", "search.share", "header.autohide"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": {"provider": "mike"}}</script>
     
     
 
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
 <script>
